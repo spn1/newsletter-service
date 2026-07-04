@@ -1,0 +1,15 @@
+[package]
+name = "ns"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "ns_lib"
+path = "src/lib.rs"
+
+[dependencies]
+actix-web = "4.13.0"
+tokio = { version = "1.50.0", features = ["macros", "rt-multi-thread"] }
+
+[dev-dependencies]
+reqwest = "0.12"
