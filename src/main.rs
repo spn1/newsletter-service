@@ -1,6 +1,6 @@
 use std::net::TcpListener;
 
-use ns_lib::run;
+use ns_lib::startup::run;
 
 #[tokio::main]
 async fn main() -> Result<(), std::io::Error> {
